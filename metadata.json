@@ -1,0 +1,5 @@
+{
+  "name": "DAILY TASK ALLOCATOR",
+  "description": "A high-performance daily task allocator designed for complex shift patterns, featuring round-robin distribution and specialized zone controller management.",
+  "requestFramePermissions": []
+}
